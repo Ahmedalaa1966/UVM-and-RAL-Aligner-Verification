@@ -1,0 +1,89 @@
+# vsim -c -coverage -voptargs="+acc" -sv_seed 1 -l logs/cfs_algn_test_random.log work.testbench "+UVM_TESTNAME=cfs_algn_test_random" -do "coverage save -onexit logs/cfs_algn_test_random.ucdb; run -all; quit -f" 
+# Start time: 14:43:35 on Dec 16,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.cfs_algn_if(fast)
+# Loading work.cfs_md_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.cfs_algn_reg_pkg(fast)
+# Loading work.uvm_ext_pkg(fast)
+# Loading work.cfs_md_pkg(fast)
+# Loading work.cfs_apb_if(fast)
+# Loading work.cfs_apb_pkg(fast)
+# Loading work.cfs_algn_pkg(fast)
+# Loading work.cfs_algn_test_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.testbench(fast)
+# Loading work.cfs_apb_if(fast__2)
+# Loading work.cfs_md_if(fast__2)
+# Loading work.cfs_algn_if(fast__2)
+# Loading work.cfs_aligner(fast)
+# Loading work.cfs_aligner_core(fast)
+# Loading work.cfs_rx_ctrl(fast)
+# Loading work.cfs_synch(fast)
+# Loading work.cfs_synch_fifo(fast)
+# Loading work.cfs_tx_ctrl(fast)
+# Loading work.cfs_ctrl(fast)
+# Loading work.cfs_regs(fast)
+# Loading work.cfs_edge_detect(fast)
+# Loading work.cfs_edge_detect(fast__1)
+# Loading D:/programs/questasim download/uvm-1.1d\win64\uvm_dpi.dll
+# coverage save -onexit logs/cfs_algn_test_random.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test cfs_algn_test_random...
+# UVM_INFO APB/cfs_apb_driver.sv(28) @ 100000: uvm_test_top.env.apb_agent.driver [DEBUG] Driving "default_parent_seq.item": dir: CFS_APB_WRITE, addr: f0, data: 1f, pre_drive_delay: 4, post_drive_delay: 2
+# UVM_INFO APB/cfs_apb_monitor.sv(64) @ 165000: uvm_test_top.env.apb_agent.monitor [DEBUG] Monitored item:: dir: CFS_APB_WRITE, addr: f0, data: 1f, response: CFS_APB_OKAY, length: 3, prev_item_delay: 11
+# UVM_INFO APB/cfs_apb_driver.sv(28) @ 185000: uvm_test_top.env.apb_agent.driver [DEBUG] Driving "default_parent_seq.item": dir: CFS_APB_WRITE, addr: 0, data: 10004, pre_drive_delay: 3, post_drive_delay: 0
+# UVM_INFO cfs_algn_clr_cnt_drop.sv(29) @ 245000: reporter [DEBUG] Clearing reg_block.STATUS.CNT_DROP
+# UVM_INFO APB/cfs_apb_monitor.sv(64) @ 245000: uvm_test_top.env.apb_agent.monitor [DEBUG] Monitored item:: dir: CFS_APB_WRITE, addr: 0, data: 10004, response: CFS_APB_OKAY, length: 3, prev_item_delay: 5
+# UVM_INFO MD/cfs_md_driver_master.sv(21) @ 245000: uvm_test_top.env.md_rx_agent.driver [DEBUG] Driving "uvm_test_top.env.virtual_sequencer.seq_slow_pace.rx_sequence.item": data: {'h08, 'hfa, 'hf0, 'hed}, offset: 0, pre_drive_delay: 3, post_drive_delay: 3
+# ** Fatal: (SIGSEGV) Bad handle or reference.
+#    Time: 285 ns  Iteration: 1  Process: /uvm_ext_pkg::uvm_ext_monitor #(virtual cfs_md_if #(.DATA_WIDTH(32)), cfs_md_pkg::cfs_md_item_mon)::collect_transactions/#FORK#44_4f6422d5 File: cfs_algn_scoreboard.sv
+# Fatal error in Function cfs_algn_pkg/cfs_algn_scoreboard::write_in_agent_rx at cfs_algn_scoreboard.sv line 236
+# 
+# HDL call sequence:
+# Stopped at cfs_algn_scoreboard.sv 236 Function cfs_algn_pkg/cfs_algn_scoreboard::write_in_agent_rx
+# called from  cfs_algn_scoreboard.sv 8 Function cfs_algn_pkg/uvm_analysis_imp_in_agent_rx::write
+# called from  D:/programs/questasim download/win64/../verilog_src/uvm-1.1d/src/tlm1/uvm_analysis_port.svh 76 Function uvm_pkg/uvm_analysis_port::write
+# called from  MD/cfs_md_monitor.sv 75 Task cfs_md_pkg/cfs_md_monitor::collect_transaction
+# called from  EXT/uvm_ext_monitor.sv 48 Task uvm_ext_pkg/uvm_ext_monitor::collect_transactions
+# 
+#  quit -f
+# End time: 14:43:49 on Dec 16,2026, Elapsed time: 0:00:14
+# Errors: 1, Warnings: 0

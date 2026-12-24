@@ -1,0 +1,17 @@
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 12:41:06 on Dec 19,2026
+vlog -sv -timescale 1ns/1ps "+cover=bcesft" "+incdir+DUT" DUT/design.sv -l logs/compile_dut.log 
+-- Compiling module cfs_synch
+-- Compiling module cfs_synch_fifo
+-- Compiling module cfs_rx_ctrl
+-- Compiling module cfs_ctrl
+-- Compiling module cfs_tx_ctrl
+-- Compiling module cfs_edge_detect
+-- Compiling module cfs_regs
+-- Compiling module cfs_aligner_core
+-- Compiling module cfs_aligner
+
+Top level modules:
+	cfs_aligner
+End time: 12:41:07 on Dec 19,2026, Elapsed time: 0:00:01
+Errors: 0, Warnings: 0

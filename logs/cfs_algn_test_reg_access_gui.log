@@ -1,0 +1,175 @@
+# Reading pref.tcl
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# vsim -gui -onfinish stop -uvmcontrol=all -coverage -voptargs="+acc" -sv_seed 1 -l logs/cfs_algn_test_reg_access_gui.log work.testbench "+UVM_TESTNAME=cfs_algn_test_reg_access" -do "add wave /testbench/apb_if/*; add wave /testbench/md_rx_if/*; add wave /testbench/md_tx_if/*; add wave /testbench/algn_if/*; run -all; catch {add wave -divider TRANSACTIONS}; catch {add wave -label APB_ITEM /uvm_root/uvm_test_top/env/apb_agent/monitor/APB_ITEM}; catch {add wave -label REG_ITEM /uvm_root/uvm_test_top/env/predictor/REG_ITEM}; catch {add wave -label MD_RX_ITEM /uvm_root/uvm_test_top/env/md_rx_agent/monitor/MD_ITEM}; catch {add wave -label MD_TX_ITEM /uvm_root/uvm_test_top/env/md_tx_agent/monitor/MD_ITEM}; wave zoom full" 
+# Start time: 15:36:49 on Dec 18,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: MD/cfs_md_sequencer_base.sv(12): (vopt-2250) Function "get_data_width" has no return value assignment.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.cfs_algn_if(fast)
+# Loading work.cfs_md_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.cfs_algn_reg_pkg(fast)
+# Loading work.uvm_ext_pkg(fast)
+# Loading work.cfs_md_pkg(fast)
+# Loading work.cfs_apb_if(fast)
+# Loading work.cfs_apb_pkg(fast)
+# Loading work.cfs_algn_pkg(fast)
+# Loading work.cfs_algn_test_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.testbench(fast)
+# Loading work.cfs_apb_if(fast__2)
+# Loading work.cfs_md_if(fast__2)
+# Loading work.cfs_algn_if(fast__2)
+# Loading work.cfs_aligner(fast)
+# Loading work.cfs_aligner_core(fast)
+# Loading work.cfs_rx_ctrl(fast)
+# Loading work.cfs_synch(fast)
+# Loading work.cfs_synch_fifo(fast)
+# Loading work.cfs_tx_ctrl(fast)
+# Loading work.cfs_ctrl(fast)
+# Loading work.cfs_regs(fast)
+# Loading work.cfs_edge_detect(fast)
+# Loading work.cfs_edge_detect(fast__1)
+# Loading D:/programs/questasim download/uvm-1.1d\win64\uvm_dpi.dll
+# add wave /testbench/apb_if/*
+#  add wave /testbench/md_rx_if/*
+#  add wave /testbench/md_tx_if/*
+#  add wave /testbench/algn_if/*
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(all)
+# UVM_INFO @ 0: reporter [RNTST] Running test cfs_algn_test_reg_access...
+# **************************************************************************
+# * Questa UVM Transaction Recording Turned ON.                            *
+# * recording_detail has been set.                                         *
+# *  To turn off, set 'recording_detail' to off:                           *
+# * uvm_config_db#(int)            ::set(null, "", "recording_detail", 0); *
+# * uvm_config_db#(uvm_bitstream_t)::set(null, "", "recording_detail", 0); *
+# **************************************************************************
+# UVM_INFO MD/cfs_md_driver_master.sv(21) @ 100000: uvm_test_top.env.md_rx_agent.driver [DEBUG] Driving "uvm_test_top.env.md_rx_agent.sequencer.seq_simple.item": data: {'h4b, 'hc8, 'h99}, offset: 0, pre_drive_delay: 4, post_drive_delay: 4
+# UVM_INFO cfs_algn_model.sv(351) @ 136000: uvm_test_top.env.model [DEBUG] Increment reg_block.STATUS.CNT_DROP: 1 due to: CFS_MD_ERR
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(513) @ 145000: reporter [ILLEGALNAME] 'offset:0 data:{4b,c8,99} resp:ERR' is not a legal c identifier name, changed to
+# UVM_WARNING verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(515) @ 145000: reporter [ILLEGALNAME] 'offset_0_data__4b_c8_99__resp_ERR'. Streams must be named as a legal c identifier.
+# ** Warning: (vsim-8256) At 145 ns, a transaction tag was created with an invalid name:
+# 'offset:0 data:{4b,c8,99} resp:ERR'.
+# The name should be a valid identifier.
+# UVM_INFO MD/cfs_md_monitor.sv(89) @ 145000: uvm_test_top.env.md_rx_agent.monitor [DEBUG] Monitored item: [136000000..145000000] data: {'h4b, 'hc8, 'h99}, size: 3, offset: 0, response: CFS_MD_ERR, length: 1, prev_item_delay: 10
+# UVM_INFO MD/cfs_md_driver_master.sv(21) @ 185000: uvm_test_top.env.md_rx_agent.driver [DEBUG] Driving "uvm_test_top.env.md_rx_agent.sequencer.seq_simple.item": data: {'h07, 'ha3, 'h5f}, offset: 0, pre_drive_delay: 1, post_drive_delay: 4
+# UVM_INFO cfs_algn_model.sv(351) @ 196000: uvm_test_top.env.model [DEBUG] Increment reg_block.STATUS.CNT_DROP: 2 due to: CFS_MD_ERR
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(513) @ 205000: reporter [ILLEGALNAME] 'offset:0 data:{07,a3,5f} resp:ERR' is not a legal c identifier name, changed to
+# UVM_WARNING verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(515) @ 205000: reporter [ILLEGALNAME] 'offset_0_data__07_a3_5f__resp_ERR'. Streams must be named as a legal c identifier.
+# ** Warning: (vsim-8256) At 205 ns, a transaction tag was created with an invalid name:
+# 'offset:0 data:{07,a3,5f} resp:ERR'.
+# The name should be a valid identifier.
+# UVM_INFO MD/cfs_md_monitor.sv(89) @ 205000: uvm_test_top.env.md_rx_agent.monitor [DEBUG] Monitored item: [196000000..205000000] data: {'h07, 'ha3, 'h5f}, size: 3, offset: 0, response: CFS_MD_ERR, length: 1, prev_item_delay: 5
+# UVM_INFO APB/cfs_apb_driver.sv(28) @ 245000: uvm_test_top.env.apb_agent.driver [DEBUG] Driving "default_parent_seq.item": dir: CFS_APB_READ, addr: c, pre_drive_delay: 3, post_drive_delay: 5
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(513) @ 305000: reporter [ILLEGALNAME] 'READ addr:c data:2 resp:OKAY' is not a legal c identifier name, changed to
+# UVM_WARNING verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(515) @ 305000: reporter [ILLEGALNAME] 'READ_addr_c_data_2_resp_OKAY'. Streams must be named as a legal c identifier.
+# ** Warning: (vsim-8256) At 305 ns, a transaction tag was created with an invalid name:
+# 'READ addr:c data:2 resp:OKAY'.
+# The name should be a valid identifier.
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(513) @ 305000: reporter [ILLEGALNAME] 'READ STATUS CNT_DROP:2 RX_LVL:0 TX_LVL:0' is not a legal c identifier name, changed to
+# UVM_WARNING verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(515) @ 305000: reporter [ILLEGALNAME] 'READ_STATUS_CNT_DROP_2_RX_LVL_0_TX_LVL_0'. Streams must be named as a legal c identifier.
+# ** Warning: (vsim-8256) At 305 ns, a transaction tag was created with an invalid name:
+# 'READ STATUS CNT_DROP:2 RX_LVL:0 TX_LVL:0'.
+# The name should be a valid identifier.
+# UVM_INFO APB/cfs_apb_monitor.sv(76) @ 305000: uvm_test_top.env.apb_agent.monitor [DEBUG] Monitored item:: dir: CFS_APB_READ, addr: c, data: 2, response: CFS_APB_OKAY, length: 3, prev_item_delay: 25
+# UVM_INFO APB/cfs_apb_driver.sv(28) @ 355000: uvm_test_top.env.apb_agent.driver [DEBUG] Driving "default_parent_seq.item": dir: CFS_APB_WRITE, addr: 0, data: 10001, pre_drive_delay: 3, post_drive_delay: 3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(513) @ 415000: reporter [ILLEGALNAME] 'WRITE addr:0 data:10001 resp:OKAY' is not a legal c identifier name, changed to
+# UVM_WARNING verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(515) @ 415000: reporter [ILLEGALNAME] 'WRITE_addr_0_data_10001_resp_OKAY'. Streams must be named as a legal c identifier.
+# ** Warning: (vsim-8256) At 415 ns, a transaction tag was created with an invalid name:
+# 'WRITE addr:0 data:10001 resp:OKAY'.
+# The name should be a valid identifier.
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(513) @ 415000: reporter [ILLEGALNAME] 'WRITE CTRL SIZE:1 OFFSET:0 CLR:1' is not a legal c identifier name, changed to
+# UVM_WARNING verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(515) @ 415000: reporter [ILLEGALNAME] 'WRITE_CTRL_SIZE_1_OFFSET_0_CLR_1'. Streams must be named as a legal c identifier.
+# ** Warning: (vsim-8256) At 415 ns, a transaction tag was created with an invalid name:
+# 'WRITE CTRL SIZE:1 OFFSET:0 CLR:1'.
+# The name should be a valid identifier.
+# UVM_INFO cfs_algn_clr_cnt_drop.sv(29) @ 415000: reporter [DEBUG] Clearing reg_block.STATUS.CNT_DROP
+# UVM_INFO APB/cfs_apb_monitor.sv(76) @ 415000: uvm_test_top.env.apb_agent.monitor [DEBUG] Monitored item:: dir: CFS_APB_WRITE, addr: 0, data: 10001, response: CFS_APB_OKAY, length: 3, prev_item_delay: 8
+# UVM_INFO APB/cfs_apb_driver.sv(28) @ 445000: uvm_test_top.env.apb_agent.driver [DEBUG] Driving "default_parent_seq.item": dir: CFS_APB_READ, addr: c, pre_drive_delay: 0, post_drive_delay: 4
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(513) @ 475000: reporter [ILLEGALNAME] 'READ addr:c data:0 resp:OKAY' is not a legal c identifier name, changed to
+# UVM_WARNING verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(515) @ 475000: reporter [ILLEGALNAME] 'READ_addr_c_data_0_resp_OKAY'. Streams must be named as a legal c identifier.
+# ** Warning: (vsim-8256) At 475 ns, a transaction tag was created with an invalid name:
+# 'READ addr:c data:0 resp:OKAY'.
+# The name should be a valid identifier.
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(513) @ 475000: reporter [ILLEGALNAME] 'READ STATUS CNT_DROP:0 RX_LVL:0 TX_LVL:0' is not a legal c identifier name, changed to
+# UVM_WARNING verilog_src/questa_uvm_pkg-1.2/src/questa-recorder.svh(515) @ 475000: reporter [ILLEGALNAME] 'READ_STATUS_CNT_DROP_0_RX_LVL_0_TX_LVL_0'. Streams must be named as a legal c identifier.
+# ** Warning: (vsim-8256) At 475 ns, a transaction tag was created with an invalid name:
+# 'READ STATUS CNT_DROP:0 RX_LVL:0 TX_LVL:0'.
+# The name should be a valid identifier.
+# UVM_INFO APB/cfs_apb_monitor.sv(76) @ 475000: uvm_test_top.env.apb_agent.monitor [DEBUG] Monitored item:: dir: CFS_APB_READ, addr: c, data: 0, response: CFS_APB_OKAY, length: 3, prev_item_delay: 3
+# UVM_INFO cfs_algn_test_reg_access.sv(45) @ 615000: uvm_test_top [DEBUG] this is the end of the test
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 615000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO cfs_algn_coverage.sv(92) @ 615000: uvm_test_top.env.coverage [DEBUG] Coverage: 
+#    cover_split:            0.00%
+#       ctrl_offset:         0.00%
+#       ctrl_size:           0.00%
+#       md_offset:           0.00%
+#       md_size:             0.00%
+#       num_bytes_needed:    0.00%
+#       all:                 0.00%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   27
+# UVM_WARNING :    8
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [DEBUG]    15
+# [ILLEGALNAME]    16
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : D:/programs/questasim download/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 615 ns  Iteration: 54  Instance: /testbench
+# Break in Task uvm_pkg/uvm_root::run_test at D:/programs/questasim download/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+#  catch {add wave -divider TRANSACTIONS}
+# 0
+#  catch {add wave -label APB_ITEM /uvm_root/uvm_test_top/env/apb_agent/monitor/APB_ITEM}
+# 0
+#  catch {add wave -label REG_ITEM /uvm_root/uvm_test_top/env/predictor/REG_ITEM}
+# 0
+#  catch {add wave -label MD_RX_ITEM /uvm_root/uvm_test_top/env/md_rx_agent/monitor/MD_ITEM}
+# 0
+#  catch {add wave -label MD_TX_ITEM /uvm_root/uvm_test_top/env/md_tx_agent/monitor/MD_ITEM}
+# 1
+#  wave zoom full
+# {0 ps} {645750 ps}
+# Causality operation skipped due to absence of debug database file

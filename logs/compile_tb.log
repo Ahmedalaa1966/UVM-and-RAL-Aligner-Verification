@@ -1,0 +1,26 @@
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 12:41:07 on Dec 19,2026
+vlog -sv -timescale 1ns/1ps "+incdir+." "+incdir+EXT" "+incdir+APB" "+incdir+MD" "+incdir+RAL" testbench.sv -l logs/compile_tb.log 
+** Note: (vlog-2286) cfs_algn_test_pkg.sv(4): Using implicit +incdir+D:/programs/questasim download/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Compiling package uvm_ext_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Compiling interface cfs_apb_if
+-- Compiling package cfs_apb_pkg
+-- Importing package uvm_ext_pkg
+-- Compiling interface cfs_md_if
+-- Compiling package cfs_md_pkg
+-- Compiling package cfs_algn_reg_pkg
+-- Compiling interface cfs_algn_if
+-- Compiling package cfs_algn_pkg
+-- Importing package cfs_apb_pkg
+-- Importing package cfs_md_pkg
+-- Importing package cfs_algn_reg_pkg
+-- Compiling package cfs_algn_test_pkg
+-- Importing package cfs_algn_pkg
+-- Compiling module testbench
+-- Importing package cfs_algn_test_pkg
+
+Top level modules:
+	testbench
+End time: 12:41:08 on Dec 19,2026, Elapsed time: 0:00:01
+Errors: 0, Warnings: 0
